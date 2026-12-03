@@ -1,31 +1,42 @@
 # ARGIA Instalación Conectada
 
-> Web del proyecto de **Digitalización** · 2ª evaluación · Grado Medio de Instalaciones Eléctricas y Automáticas
+> Web del proyecto de **Digitalización** · 2ª evaluación · Grado Medio de Instalaciones Eléctricas y Automáticas  
 > Empresa ficticia: **ARGIA Instalaciones Eléctricas S.L.**
 
 | | |
 |---|---|
-| **Autor/a** | _Nombre y apellidos_ |
-| **Web publicada** | _https://tuusuario.github.io/instalacion-conectada-tunombre/_ |
-| **Mis tecnologías (Sprint 4)** | _..._ |
+| **Autor/a** | _Completar con el nombre que quieras entregar al profesor_ |
+| **Repositorio** | https://github.com/Ian-AF09/digi-argia-gm |
+| **Web publicada** | Pendiente de activar y comprobar GitHub Pages |
+| **Tecnologías** | HTML, CSS, JavaScript, Tailwind CSS, Chart.js, PapaParse y QRCode.js |
 
-## La nube en mi vida (Sprint 0)
-| Servicio que uso | ¿Qué pasaría si desapareciera mañana? |
-|---|---|
-| | |
+## Qué tiene la web
 
-## Qué tiene mi web
-- [ ] Portada y clientes
-- [ ] La nube en ARGIA
-- [ ] Partes de intervención (formulario + QR + tabla)
-- [ ] Instalación conectada (gráficos del analizador + análisis de la avería y de la factura)
-- [ ] Tecnologías habilitadoras
-- [ ] Propuesta de digitalización
+- [x] Portada y clientes
+- [x] La nube en ARGIA
+- [x] Prototipo de partes de intervención (formulario, QR y tabla de ejemplo)
+- [x] Instalación conectada (gráficos, semáforo y análisis de datos)
+- [x] Índice de tecnologías habilitadoras
+- [x] Propuesta de digitalización y calculadora de retorno
+
+## Pendiente de completar por el alumno
+
+- [ ] Activar GitHub Pages en Settings → Pages → Deploy from a branch → main → /(root).
+- [ ] Comprobar la dirección publicada y sustituir el estado anterior por la URL real.
+- [ ] Conectar Google Forms y Google Sheets reales; la página de partes actual es una demostración local.
+- [ ] Completar las dos fichas de tecnologías asignadas por el profesor con fuentes verificadas y mini-test.
+- [ ] Hacer la auditoría del taller con observaciones y fotografías propias autorizadas.
+- [ ] Completar el nombre y la actividad personal «La nube en mi vida».
+- [ ] Actualizar el diario de prompts en Excel según las instrucciones de clase.
 
 ## Lo más importante que he aprendido
-_3–5 frases al final del trimestre._
+
+_Al final del trimestre, escribe aquí 3–5 frases con tus propias palabras sobre la nube, el IoT, el análisis de datos y el mantenimiento predictivo._
 
 ## Proceso
-- Diario de prompts: [`docs/diario-de-prompts.xlsx`](docs/diario-de-prompts.xlsx)
-- Fichas de cada sprint: [`docs/sprints/`](docs/sprints/)
-- Para empezar: [`docs/00-guia-de-arranque.md`](docs/00-guia-de-arranque.md)
+
+- Fichas de cada sprint: [docs/sprints](docs/sprints/)
+- Para empezar: [guía de arranque](docs/00-guia-de-arranque.md)
+- Contexto de ARGIA: [dosier de empresa](docs/empresa-argia.md)
+
+> Los CSV de datos del proyecto se mantienen sin modificar. El formulario de partes de esta versión es una demo local: no envía datos a una hoja compartida.
