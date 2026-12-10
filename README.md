@@ -5,8 +5,8 @@
 
 | | |
 |---|---|
-| **Autor/a** |Ibon Merino|
-| **Web publicada** | https://imerino-sd.github.io/digi-argia-gm/ |
+| **Autor/a** |Ian Acosta|
+| **Web publicada** | https://ian-af09.github.io/digi-argia-gm/ |
 | **Mis tecnologías (Sprint 4)** | _..._ |
 
 ## La nube en mi vida (Sprint 0)
