@@ -24,12 +24,198 @@
   </header>
   <main class="flex-1">
     <section class="border-b border-slate-200 bg-slate-100 text-slate-800">
-      <div class="mx-auto flex min-h-[42vh] max-w-7xl items-center px-5 py-16 sm:px-8 sm:py-20">
+      <div class="mx-auto flex min-h-[30vh] max-w-7xl items-center px-5 py-12 sm:px-8 sm:py-16">
         <div class="border-l-4 border-blue-900 pl-5 sm:pl-7">
           <p class="text-sm font-semibold uppercase tracking-[0.16em] text-blue-800">ARGIA · Servicios digitales</p>
           <h1 class="mt-4 max-w-3xl text-4xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">La nube en ARGIA</h1>
+          <p class="mt-4 max-w-2xl text-lg leading-relaxed text-slate-600">Qué significa trabajar con servicios en Internet y cuáles usamos en este proyecto.</p>
         </div>
       </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-5 py-12 sm:px-8 lg:py-16">
+      <div class="grid gap-8 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
+        <div>
+          <p class="text-sm font-semibold uppercase tracking-[0.16em] text-blue-800">Una idea sencilla</p>
+          <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-950">¿Qué es la nube?</h2>
+          <p class="mt-4 leading-relaxed text-slate-600">
+            La nube son ordenadores y programas conectados a Internet que guardan datos o prestan servicios.
+            En vez de tener toda la infraestructura en ARGIA, accedemos a ella desde un navegador.
+          </p>
+        </div>
+        <div class="border border-slate-200 bg-white p-5 sm:p-7">
+          <h3 class="font-semibold text-slate-900">Esquema: la nube se parece a la red eléctrica</h3>
+          <p class="mt-2 text-sm leading-relaxed text-slate-600">No tenemos una central eléctrica en la oficina: usamos la red y pagamos según el servicio. Con la nube, un proveedor mantiene los equipos y ARGIA se conecta por Internet.</p>
+          <div class="mt-6 grid gap-3 sm:grid-cols-[1fr_auto_1fr_auto_1fr] sm:items-stretch" aria-label="Comparación entre red eléctrica y servicios en la nube">
+            <div class="border-l-2 border-blue-900 bg-slate-50 p-4">
+              <p class="text-xs font-semibold uppercase tracking-wide text-blue-800">Red eléctrica</p>
+              <p class="mt-1 font-semibold text-slate-900">Central</p>
+              <p class="mt-1 text-sm text-slate-600">Genera electricidad</p>
+              <div class="mt-4 border-t border-slate-200 pt-3">
+                <p class="text-xs font-semibold uppercase tracking-wide text-blue-800">Nube</p>
+                <p class="mt-1 font-semibold text-slate-900">Centro de datos</p>
+                <p class="mt-1 text-sm text-slate-600">Aloja servicios y datos</p>
+              </div>
+            </div>
+            <span class="hidden items-center text-2xl text-blue-900 sm:flex" aria-hidden="true">→</span>
+            <span class="flex justify-center text-2xl text-blue-900 sm:hidden" aria-hidden="true">↓</span>
+            <div class="border-l-2 border-blue-900 bg-slate-50 p-4">
+              <p class="text-xs font-semibold uppercase tracking-wide text-blue-800">Red eléctrica</p>
+              <p class="mt-1 font-semibold text-slate-900">Cables de la red</p>
+              <p class="mt-1 text-sm text-slate-600">Transportan la energía</p>
+              <div class="mt-4 border-t border-slate-200 pt-3">
+                <p class="text-xs font-semibold uppercase tracking-wide text-blue-800">Nube</p>
+                <p class="mt-1 font-semibold text-slate-900">Internet</p>
+                <p class="mt-1 text-sm text-slate-600">Conecta con el servicio</p>
+              </div>
+            </div>
+            <span class="hidden items-center text-2xl text-blue-900 sm:flex" aria-hidden="true">→</span>
+            <span class="flex justify-center text-2xl text-blue-900 sm:hidden" aria-hidden="true">↓</span>
+            <div class="border-l-2 border-blue-900 bg-slate-50 p-4">
+              <p class="text-xs font-semibold uppercase tracking-wide text-blue-800">Red eléctrica</p>
+              <p class="mt-1 font-semibold text-slate-900">Cuadro de ARGIA</p>
+              <p class="mt-1 text-sm text-slate-600">Recibe electricidad</p>
+              <div class="mt-4 border-t border-slate-200 pt-3">
+                <p class="text-xs font-semibold uppercase tracking-wide text-blue-800">Nube</p>
+                <p class="mt-1 font-semibold text-slate-900">Ordenador o móvil</p>
+                <p class="mt-1 text-sm text-slate-600">Accede al servicio</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="border-y border-slate-200 bg-white">
+      <div class="mx-auto max-w-7xl px-5 py-12 sm:px-8 lg:py-16">
+        <p class="text-sm font-semibold uppercase tracking-[0.16em] text-blue-800">Tres modelos de servicio</p>
+        <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-950">¿Qué parte hace el proveedor?</h2>
+        <div class="mt-7 grid gap-4 md:grid-cols-3">
+          <article class="border-t-2 border-slate-400 bg-slate-50 p-5">
+            <h3 class="text-xl font-semibold text-slate-900">IaaS · infraestructura</h3>
+            <p class="mt-2 leading-relaxed text-slate-600">Alquilas ordenadores y almacenamiento; tú configuras el sistema. Como alquilar el local vacío y montar el cuadro y la instalación.</p>
+            <p class="mt-3 text-sm text-slate-700"><strong>Ejemplo:</strong> alquilar un servidor virtual.</p>
+          </article>
+          <article class="border-t-2 border-blue-900 bg-slate-50 p-5">
+            <h3 class="text-xl font-semibold text-slate-900">PaaS · plataforma</h3>
+            <p class="mt-2 leading-relaxed text-slate-600">El proveedor mantiene el entorno y tú lo usas para desarrollar o publicar. Como recibir un cuadro preparado y conectar tu circuito.</p>
+            <p class="mt-3 text-sm text-slate-700"><strong>Ejemplo:</strong> GitHub Codespaces o GitHub Pages.</p>
+          </article>
+          <article class="border-t-2 border-slate-400 bg-slate-50 p-5">
+            <h3 class="text-xl font-semibold text-slate-900">SaaS · aplicación</h3>
+            <p class="mt-2 leading-relaxed text-slate-600">Usas un programa listo desde Internet; el proveedor lo mantiene. Como usar un aparato conectado sin construirlo por dentro.</p>
+            <p class="mt-3 text-sm text-slate-700"><strong>Ejemplo:</strong> Google Forms o Google Sheets.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-5 py-12 sm:px-8 lg:py-16">
+      <p class="text-sm font-semibold uppercase tracking-[0.16em] text-blue-800">Herramientas del proyecto</p>
+      <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-950">Servicios que usamos en la nube</h2>
+      <p class="mt-3 max-w-3xl leading-relaxed text-slate-600">
+        Los planes y precios pueden cambiar. “Gratis” indica que existe una opción sin coste; el uso extra o las funciones de empresa pueden ser de pago.
+      </p>
+      <div class="mt-7 overflow-x-auto border border-slate-200 bg-white" tabindex="0" role="region" aria-label="Tabla de servicios en la nube; desplázate horizontalmente para ver todas las columnas">
+        <table class="w-full min-w-[900px] border-collapse text-left text-sm">
+          <caption class="sr-only">Uso, modelo, coste y efecto de una interrupción de cada servicio cloud del proyecto ARGIA.</caption>
+          <thead class="bg-slate-900 text-white">
+            <tr>
+              <th scope="col" class="p-4 font-semibold">Servicio</th>
+              <th scope="col" class="p-4 font-semibold">Para qué lo usamos</th>
+              <th scope="col" class="p-4 font-semibold">Modelo</th>
+              <th scope="col" class="p-4 font-semibold">Coste</th>
+              <th scope="col" class="p-4 font-semibold">Si deja de funcionar…</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-slate-200 text-slate-700">
+            <tr>
+              <th scope="row" class="p-4 font-semibold text-slate-900">GitHub</th>
+              <td class="p-4">Guardar el código y su historial de cambios.</td>
+              <td class="p-4">SaaS</td>
+              <td class="p-4">Plan Free disponible; hay planes y funciones de pago.</td>
+              <td class="p-4">No podríamos acceder a repositorios ni subir cambios mientras dure la caída.</td>
+            </tr>
+            <tr class="bg-slate-50">
+              <th scope="row" class="p-4 font-semibold text-slate-900">GitHub Pages</th>
+              <td class="p-4">Publicar esta web estática en Internet.</td>
+              <td class="p-4">PaaS</td>
+              <td class="p-4">La web pública del proyecto se publica sin coste adicional; hay límites según el plan.</td>
+              <td class="p-4">La web no estaría disponible; el código seguiría guardado en GitHub.</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-4 font-semibold text-slate-900">GitHub Codespaces</th>
+              <td class="p-4">Abrir el entorno de programación desde el navegador.</td>
+              <td class="p-4">PaaS</td>
+              <td class="p-4">Incluye una cuota mensual personal; el uso que la supera puede cobrarse o bloquearse.</td>
+              <td class="p-4">No podríamos programar en ese entorno; se puede trabajar en un equipo local si el proyecto está disponible.</td>
+            </tr>
+            <tr class="bg-slate-50">
+              <th scope="row" class="p-4 font-semibold text-slate-900">GitHub Copilot</th>
+              <td class="p-4">Ayudar a redactar y revisar código durante el desarrollo.</td>
+              <td class="p-4">SaaS</td>
+              <td class="p-4">Hay plan Free limitado y planes de pago; estudiantes verificados pueden optar a beneficios educativos.</td>
+              <td class="p-4">Perderíamos la ayuda de IA; el código y la web seguirían funcionando.</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-4 font-semibold text-slate-900">Google Forms</th>
+              <td class="p-4">Recoger respuestas de ejemplo para los partes de intervención.</td>
+              <td class="p-4">SaaS</td>
+              <td class="p-4">Disponible con cuenta personal; las funciones de Google Workspace son de pago.</td>
+              <td class="p-4">No podríamos enviar ni rellenar el formulario; las respuestas ya guardadas podrían seguir en Sheets.</td>
+            </tr>
+            <tr class="bg-slate-50">
+              <th scope="row" class="p-4 font-semibold text-slate-900">Google Sheets</th>
+              <td class="p-4">Organizar las respuestas de los formularios en una hoja de cálculo.</td>
+              <td class="p-4">SaaS</td>
+              <td class="p-4">Disponible con cuenta personal; Google Workspace ofrece planes de pago.</td>
+              <td class="p-4">No podríamos consultar o actualizar la hoja hasta que vuelva el servicio.</td>
+            </tr>
+            <tr>
+              <th scope="row" class="p-4 font-semibold text-slate-900">Plataforma del analizador</th>
+              <td class="p-4">Consultar en la plataforma del fabricante las mediciones de los cuadros.</td>
+              <td class="p-4">SaaS</td>
+              <td class="p-4">Depende del fabricante y del contrato; hay que confirmar si incluye cuota.</td>
+              <td class="p-4">No podríamos consultar lecturas en esa plataforma; la recuperación de datos dependería del equipo y del proveedor.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-3 text-sm text-slate-500">La plataforma del analizador no está identificada en los datos del proyecto, así que su precio y las copias disponibles deben confirmarse con el proveedor.</p>
+    </section>
+
+    <section class="border-y border-slate-200 bg-slate-100">
+      <div class="mx-auto grid max-w-7xl gap-8 px-5 py-12 sm:px-8 lg:grid-cols-2 lg:py-16">
+        <div>
+          <h2 class="text-2xl font-bold text-slate-950">Ventajas para ARGIA</h2>
+          <ul class="mt-5 space-y-3 text-slate-700">
+            <li class="border-l-2 border-blue-900 pl-3">Consultar información y partes desde la oficina o desde una intervención.</li>
+            <li class="border-l-2 border-blue-900 pl-3">Empezar sin comprar y mantener un servidor propio.</li>
+            <li class="border-l-2 border-blue-900 pl-3">Compartir datos y colaborar con el equipo con más facilidad.</li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="text-2xl font-bold text-slate-950">Inconvenientes que debemos prever</h2>
+          <ul class="mt-5 space-y-3 text-slate-700">
+            <li class="border-l-2 border-slate-400 pl-3">Si falla Internet o el proveedor, algunas herramientas dejan de estar disponibles.</li>
+            <li class="border-l-2 border-slate-400 pl-3">Las cuotas o el uso extra pueden generar costes; hay que revisar el plan.</li>
+            <li class="border-l-2 border-slate-400 pl-3">Los datos quedan en servicios externos; debemos controlar permisos, copias y privacidad.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="mx-auto max-w-7xl px-5 py-10 sm:px-8">
+      <h2 class="text-xl font-semibold text-slate-950">Fuentes oficiales para comprobar planes y precios</h2>
+      <p class="mt-2 max-w-4xl text-sm leading-relaxed text-slate-600">Consulta las condiciones antes de contratar: las cuotas, límites y beneficios educativos pueden cambiar o depender de la cuenta y el país.</p>
+      <ul class="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-blue-900 underline decoration-blue-300 underline-offset-4">
+        <li><a href="https://github.com/pricing" target="_blank" rel="noopener noreferrer">Planes de GitHub</a></li>
+        <li><a href="https://docs.github.com/en/billing/concepts/product-billing/github-codespaces" target="_blank" rel="noopener noreferrer">Facturación de Codespaces</a></li>
+        <li><a href="https://docs.github.com/en/billing/concepts/product-billing/github-copilot-licenses" target="_blank" rel="noopener noreferrer">Planes de Copilot</a></li>
+        <li><a href="https://workspace.google.com/pricing.html" target="_blank" rel="noopener noreferrer">Precios de Google Workspace</a></li>
+        <li><a href="https://workspace.google.com/products/forms/" target="_blank" rel="noopener noreferrer">Google Forms</a></li>
+        <li><a href="https://workspace.google.com/products/sheets/" target="_blank" rel="noopener noreferrer">Google Sheets</a></li>
+      </ul>
     </section>
   </main>
   <footer class="bg-slate-950 px-5 py-7 text-center text-sm text-slate-400">
