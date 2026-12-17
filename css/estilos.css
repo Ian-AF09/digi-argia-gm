@@ -289,6 +289,193 @@ main article:hover {
   background: var(--argia-blue-pale);
 }
 
+.cloud-hero {
+  position: relative;
+  overflow: hidden;
+  border-bottom: 4px solid #6f9fc3;
+  background:
+    radial-gradient(circle at 82% 25%, rgb(129 174 207 / 18%) 0 2px, transparent 3px),
+    linear-gradient(115deg, #10243a 0%, #173c5b 62%, #245a7c 100%);
+  background-size: 24px 24px, auto;
+  color: white;
+}
+
+.cloud-hero::after {
+  position: absolute;
+  top: -9rem;
+  right: max(2rem, calc((100vw - 80rem) / 2));
+  width: 25rem;
+  height: 25rem;
+  border: 1px solid rgb(210 231 246 / 15%);
+  border-radius: 50%;
+  box-shadow: 0 0 0 2.5rem rgb(210 231 246 / 4%), 0 0 0 5rem rgb(210 231 246 / 3%);
+  content: "";
+  pointer-events: none;
+}
+
+.cloud-hero__inner {
+  position: relative;
+  z-index: 1;
+  min-height: 270px;
+}
+
+.cloud-hero__content {
+  border-left: 4px solid #9fc5e1;
+  padding-left: 1.25rem;
+}
+
+.cloud-hero__label {
+  color: #b7d4e9;
+}
+
+.cloud-hero__title {
+  color: white;
+  letter-spacing: -0.045em;
+}
+
+.cloud-hero__description {
+  color: #d3e0ea;
+}
+
+.cloud-intro-section {
+  background: white;
+}
+
+.cloud-definition {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+}
+
+.cloud-section-label {
+  color: var(--argia-blue-dark);
+  letter-spacing: 0.13em;
+}
+
+.cloud-callout {
+  border-color: var(--argia-blue);
+}
+
+.cloud-diagram {
+  position: relative;
+  border-top: 3px solid var(--argia-blue);
+  border-radius: 0.9rem;
+  background:
+    linear-gradient(145deg, #fff 0%, #f5f9fc 100%);
+  box-shadow: var(--argia-shadow);
+}
+
+.cloud-diagram__heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+}
+
+.cloud-diagram__index {
+  display: inline-flex;
+  width: 2rem;
+  height: 2rem;
+  flex: 0 0 2rem;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.45rem;
+  background: var(--argia-navy);
+  color: white;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.cloud-diagram__step {
+  border-radius: 0.55rem;
+  border-color: #9eb4c6;
+  background: white;
+}
+
+.cloud-diagram__arrow {
+  color: var(--argia-blue);
+  font-weight: 700;
+}
+
+.cloud-models-section {
+  background: #edf3f8;
+}
+
+.cloud-model-card {
+  border: 1px solid var(--argia-border);
+  border-top: 3px solid #94a8b8;
+  background: white;
+  box-shadow: 0 5px 16px rgb(16 36 58 / 5%);
+}
+
+.cloud-model-card:nth-child(2) {
+  border-top-color: var(--argia-blue);
+}
+
+.cloud-benefits-section {
+  border-color: var(--argia-border);
+  background: var(--argia-navy);
+}
+
+.cloud-benefits-grid {
+  align-items: stretch;
+}
+
+.cloud-benefit-card {
+  border: 1px solid rgb(255 255 255 / 15%);
+  border-radius: 0.75rem;
+  padding: clamp(1.25rem, 3vw, 2rem);
+}
+
+.cloud-benefit-card h2 {
+  color: white;
+}
+
+.cloud-benefit-card ul {
+  color: #e0e9f0;
+}
+
+.cloud-benefit-card li {
+  border: 0;
+  border-radius: 0.45rem;
+  padding: 0.7rem 0.85rem;
+  background: rgb(255 255 255 / 7%);
+  line-height: 1.55;
+}
+
+.cloud-benefit-card--good {
+  background: linear-gradient(145deg, #17496f, #1d5b87);
+}
+
+.cloud-benefit-card--good li {
+  border-left: 3px solid #a6cde8;
+}
+
+.cloud-benefit-card--caution {
+  background: linear-gradient(145deg, #24384b, #1a2e42);
+}
+
+.cloud-benefit-card--caution li {
+  border-left: 3px solid #9daebd;
+}
+
+.cloud-sources-section {
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+.cloud-sources-section a {
+  display: inline-block;
+  border: 1px solid var(--argia-border);
+  border-radius: 999px;
+  padding: 0.45rem 0.8rem;
+  background: white;
+  text-decoration: none;
+}
+
+.cloud-sources-section a:hover {
+  border-color: var(--argia-blue);
+  background: var(--argia-blue-pale);
+}
+
 @media (max-width: 900px) {
   .site-header__inner {
     flex-direction: column;
@@ -335,6 +522,10 @@ main article:hover {
 
   .page-hero__inner {
     min-height: 220px;
+  }
+
+  .cloud-hero__inner {
+    min-height: 235px;
   }
 }
 
