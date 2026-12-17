@@ -180,15 +180,15 @@ main article:hover {
 }
 
 .home-hero__secondary-link {
-  border-color: rgb(210 231 246 / 55%);
-  background: rgb(255 255 255 / 7%);
-  color: white;
+  border-color: #d8e4ed;
+  background: #f8fafc;
+  color: var(--argia-navy);
 }
 
 .home-hero__secondary-link:hover {
   border-color: white;
-  background: rgb(255 255 255 / 12%);
-  color: white;
+  background: #dceaf4;
+  color: var(--argia-navy);
 }
 
 .pilot-card {
