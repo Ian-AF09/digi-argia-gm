@@ -179,15 +179,20 @@ main article:hover {
   background: var(--argia-navy);
 }
 
-.home-hero__secondary-link {
-  border-color: #d8e4ed;
-  background: #f8fafc;
+main.home-main .home-hero__copy a.home-hero__secondary-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #f8fafc;
+  border-radius: 0.45rem;
+  background-color: #f8fafc;
   color: var(--argia-navy);
+  text-decoration: none;
 }
 
-.home-hero__secondary-link:hover {
+main.home-main .home-hero__copy a.home-hero__secondary-link:hover {
   border-color: white;
-  background: #dceaf4;
+  background-color: #dceaf4;
   color: var(--argia-navy);
 }
 
