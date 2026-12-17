@@ -5,13 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>La nube | ARGIA Instalación Conectada</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body class="flex min-h-screen flex-col bg-slate-50 text-slate-800">
-  <header class="border-b border-slate-200 bg-slate-950 text-white">
-    <div class="mx-auto flex max-w-7xl flex-col gap-4 px-5 py-5 sm:px-8 lg:flex-row lg:items-center lg:justify-between">
-      <a href="index.html" class="text-center text-lg font-bold tracking-wide sm:text-left" aria-label="ARGIA, ir al inicio">ARGIA <span class="text-blue-300">Instalación Conectada</span></a>
-      <nav aria-label="Menú principal">
-        <ul class="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-slate-300 lg:justify-end">
+  <header class="site-header border-b border-slate-200 bg-slate-950 text-white">
+    <div class="site-header__inner mx-auto flex max-w-7xl flex-col gap-4 px-5 py-5 sm:px-8 lg:flex-row lg:items-center lg:justify-between">
+      <a href="index.html" class="site-brand text-center text-lg font-bold tracking-wide sm:text-left" aria-label="ARGIA, ir al inicio">ARGIA <span class="text-blue-300">Instalación Conectada</span></a>
+      <nav class="site-nav" aria-label="Menú principal">
+        <ul class="site-nav__list flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-slate-300 lg:justify-end">
           <li><a href="index.html" class="hover:text-blue-300">Inicio</a></li>
           <li><a href="nube.html" aria-current="page" class="font-semibold text-blue-300 hover:text-white">La nube</a></li>
           <li><a href="partes.html" class="hover:text-blue-300">Partes</a></li>
@@ -23,12 +24,12 @@
     </div>
   </header>
   <main class="flex-1">
-    <section class="border-b border-slate-200 bg-slate-100 text-slate-800">
-      <div class="mx-auto flex min-h-[30vh] max-w-7xl items-center px-5 py-12 sm:px-8 sm:py-16">
-        <div class="border-l-4 border-blue-900 pl-5 sm:pl-7">
-          <p class="text-sm font-semibold uppercase tracking-[0.16em] text-blue-800">ARGIA · Servicios digitales</p>
-          <h1 class="mt-4 max-w-3xl text-4xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">La nube en ARGIA</h1>
-          <p class="mt-4 max-w-2xl text-lg leading-relaxed text-slate-600">Qué significa trabajar con servicios en Internet y cuáles usamos en este proyecto.</p>
+    <section class="page-hero border-b border-slate-200 bg-slate-100 text-slate-800">
+      <div class="page-hero__inner mx-auto flex min-h-[30vh] max-w-7xl items-center px-5 py-12 sm:px-8 sm:py-16">
+        <div class="page-hero__content border-l-4 border-blue-900 pl-5 sm:pl-7">
+          <p class="page-hero__label text-sm font-semibold uppercase tracking-[0.16em] text-blue-800">ARGIA · Servicios digitales</p>
+          <h1 class="page-hero__title mt-4 max-w-3xl text-4xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">La nube en ARGIA</h1>
+          <p class="page-hero__description mt-4 max-w-2xl text-lg leading-relaxed text-slate-600">Qué significa trabajar con servicios en Internet y cuáles usamos en este proyecto.</p>
         </div>
       </div>
     </section>
@@ -43,7 +44,7 @@
             En vez de tener toda la infraestructura en ARGIA, accedemos a ella desde un navegador.
           </p>
         </div>
-        <div class="border border-slate-200 bg-white p-5 sm:p-7">
+        <div class="cloud-diagram border border-slate-200 bg-white p-5 sm:p-7">
           <h3 class="font-semibold text-slate-900">Esquema: la nube se parece a la red eléctrica</h3>
           <p class="mt-2 text-sm leading-relaxed text-slate-600">No tenemos una central eléctrica en la oficina: usamos la red y pagamos según el servicio. Con la nube, un proveedor mantiene los equipos y ARGIA se conecta por Internet.</p>
           <div class="mt-6 grid gap-3 sm:grid-cols-[1fr_auto_1fr_auto_1fr] sm:items-stretch" aria-label="Comparación entre red eléctrica y servicios en la nube">
@@ -91,17 +92,17 @@
         <p class="text-sm font-semibold uppercase tracking-[0.16em] text-blue-800">Tres modelos de servicio</p>
         <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-950">¿Qué parte hace el proveedor?</h2>
         <div class="mt-7 grid gap-4 md:grid-cols-3">
-          <article class="border-t-2 border-slate-400 bg-slate-50 p-5">
+          <article class="cloud-model-card border-t-2 border-slate-400 bg-slate-50 p-5">
             <h3 class="text-xl font-semibold text-slate-900">IaaS · infraestructura</h3>
             <p class="mt-2 leading-relaxed text-slate-600">Alquilas ordenadores y almacenamiento; tú configuras el sistema. Como alquilar el local vacío y montar el cuadro y la instalación.</p>
             <p class="mt-3 text-sm text-slate-700"><strong>Ejemplo:</strong> alquilar un servidor virtual.</p>
           </article>
-          <article class="border-t-2 border-blue-900 bg-slate-50 p-5">
+          <article class="cloud-model-card border-t-2 border-blue-900 bg-slate-50 p-5">
             <h3 class="text-xl font-semibold text-slate-900">PaaS · plataforma</h3>
             <p class="mt-2 leading-relaxed text-slate-600">El proveedor mantiene el entorno y tú lo usas para desarrollar o publicar. Como recibir un cuadro preparado y conectar tu circuito.</p>
             <p class="mt-3 text-sm text-slate-700"><strong>Ejemplo:</strong> GitHub Codespaces o GitHub Pages.</p>
           </article>
-          <article class="border-t-2 border-slate-400 bg-slate-50 p-5">
+          <article class="cloud-model-card border-t-2 border-slate-400 bg-slate-50 p-5">
             <h3 class="text-xl font-semibold text-slate-900">SaaS · aplicación</h3>
             <p class="mt-2 leading-relaxed text-slate-600">Usas un programa listo desde Internet; el proveedor lo mantiene. Como usar un aparato conectado sin construirlo por dentro.</p>
             <p class="mt-3 text-sm text-slate-700"><strong>Ejemplo:</strong> Google Forms o Google Sheets.</p>
@@ -116,8 +117,8 @@
       <p class="mt-3 max-w-3xl leading-relaxed text-slate-600">
         Los planes y precios pueden cambiar. “Gratis” indica que existe una opción sin coste; el uso extra o las funciones de empresa pueden ser de pago.
       </p>
-      <div class="mt-7 overflow-x-auto border border-slate-200 bg-white" tabindex="0" role="region" aria-label="Tabla de servicios en la nube; desplázate horizontalmente para ver todas las columnas">
-        <table class="w-full min-w-[900px] border-collapse text-left text-sm">
+      <div class="cloud-table-scroll mt-7 overflow-x-auto border border-slate-200 bg-white" tabindex="0" role="region" aria-label="Tabla de servicios en la nube; desplázate horizontalmente para ver todas las columnas">
+        <table class="cloud-table w-full min-w-[900px] border-collapse text-left text-sm">
           <caption class="sr-only">Uso, modelo, coste y efecto de una interrupción de cada servicio cloud del proyecto ARGIA.</caption>
           <thead class="bg-slate-900 text-white">
             <tr>
@@ -218,7 +219,7 @@
       </ul>
     </section>
   </main>
-  <footer class="bg-slate-950 px-5 py-7 text-center text-sm text-slate-400">
+  <footer class="site-footer bg-slate-950 px-5 py-7 text-center text-sm text-slate-400">
     <p class="font-semibold text-white">ARGIA Instalaciones Eléctricas S.L.</p>
     <p class="mt-1">Empresa ficticia con fines educativos · Bizkaia</p>
   </footer>

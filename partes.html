@@ -5,13 +5,14 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Partes | ARGIA Instalación Conectada</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body class="flex min-h-screen flex-col bg-slate-50 text-slate-800">
-  <header class="border-b border-slate-200 bg-slate-950 text-white">
-    <div class="mx-auto flex max-w-7xl flex-col gap-4 px-5 py-5 sm:px-8 lg:flex-row lg:items-center lg:justify-between">
-      <a href="index.html" class="text-center text-lg font-bold tracking-wide sm:text-left" aria-label="ARGIA, ir al inicio">ARGIA <span class="text-blue-300">Instalación Conectada</span></a>
-      <nav aria-label="Menú principal">
-        <ul class="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-slate-300 lg:justify-end">
+  <header class="site-header border-b border-slate-200 bg-slate-950 text-white">
+    <div class="site-header__inner mx-auto flex max-w-7xl flex-col gap-4 px-5 py-5 sm:px-8 lg:flex-row lg:items-center lg:justify-between">
+      <a href="index.html" class="site-brand text-center text-lg font-bold tracking-wide sm:text-left" aria-label="ARGIA, ir al inicio">ARGIA <span class="text-blue-300">Instalación Conectada</span></a>
+      <nav class="site-nav" aria-label="Menú principal">
+        <ul class="site-nav__list flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-slate-300 lg:justify-end">
           <li><a href="index.html" class="hover:text-blue-300">Inicio</a></li>
           <li><a href="nube.html" class="hover:text-blue-300">La nube</a></li>
           <li><a href="partes.html" aria-current="page" class="font-semibold text-blue-300 hover:text-white">Partes</a></li>
@@ -23,16 +24,16 @@
     </div>
   </header>
   <main class="flex-1">
-    <section class="border-b border-slate-200 bg-slate-100 text-slate-800">
-      <div class="mx-auto flex min-h-[42vh] max-w-7xl items-center px-5 py-16 sm:px-8 sm:py-20">
-        <div class="border-l-4 border-blue-900 pl-5 sm:pl-7">
-          <p class="text-sm font-semibold uppercase tracking-[0.16em] text-blue-800">ARGIA · Trabajo en campo</p>
-          <h1 class="mt-4 max-w-3xl text-4xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">Partes de intervención</h1>
+    <section class="page-hero border-b border-slate-200 bg-slate-100 text-slate-800">
+      <div class="page-hero__inner mx-auto flex min-h-[42vh] max-w-7xl items-center px-5 py-16 sm:px-8 sm:py-20">
+        <div class="page-hero__content border-l-4 border-blue-900 pl-5 sm:pl-7">
+          <p class="page-hero__label text-sm font-semibold uppercase tracking-[0.16em] text-blue-800">ARGIA · Trabajo en campo</p>
+          <h1 class="page-hero__title mt-4 max-w-3xl text-4xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">Partes de intervención</h1>
         </div>
       </div>
     </section>
   </main>
-  <footer class="bg-slate-950 px-5 py-7 text-center text-sm text-slate-400">
+  <footer class="site-footer bg-slate-950 px-5 py-7 text-center text-sm text-slate-400">
     <p class="font-semibold text-white">ARGIA Instalaciones Eléctricas S.L.</p>
     <p class="mt-1">Empresa ficticia con fines educativos · Bizkaia</p>
   </footer>

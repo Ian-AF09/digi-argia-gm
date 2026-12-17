@@ -6,15 +6,16 @@
   <meta name="description" content="ARGIA Instalaciones Eléctricas: instalaciones, mantenimiento y servicio conectado para empresas de Bizkaia.">
   <title>ARGIA | Instalación Conectada</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body class="min-h-screen bg-slate-50 text-slate-800">
-  <header class="border-b border-slate-200 bg-slate-950 text-white">
-    <div class="mx-auto flex max-w-7xl flex-col gap-4 px-5 py-5 sm:px-8 lg:flex-row lg:items-center lg:justify-between">
-      <a href="index.html" class="text-center text-lg font-bold tracking-wide sm:text-left" aria-label="ARGIA, ir al inicio">
+  <header class="site-header border-b border-slate-200 bg-slate-950 text-white">
+    <div class="site-header__inner mx-auto flex max-w-7xl flex-col gap-4 px-5 py-5 sm:px-8 lg:flex-row lg:items-center lg:justify-between">
+      <a href="index.html" class="site-brand text-center text-lg font-bold tracking-wide sm:text-left" aria-label="ARGIA, ir al inicio">
         ARGIA <span class="text-blue-300">Instalación Conectada</span>
       </a>
-      <nav aria-label="Menú principal">
-        <ul class="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-slate-300 lg:justify-end">
+      <nav class="site-nav" aria-label="Menú principal">
+        <ul class="site-nav__list flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-slate-300 lg:justify-end">
           <li><a href="index.html" aria-current="page" class="font-semibold text-blue-300 hover:text-white">Inicio</a></li>
           <li><a href="nube.html" class="hover:text-blue-300">La nube</a></li>
           <li><a href="partes.html" class="hover:text-blue-300">Partes</a></li>
@@ -26,10 +27,10 @@
     </div>
   </header>
 
-  <main>
-    <section class="border-b border-slate-200 bg-slate-100 text-slate-800">
-      <div class="mx-auto grid max-w-7xl gap-10 px-5 py-14 sm:px-8 sm:py-20 lg:grid-cols-[1fr_0.9fr] lg:items-center">
-        <div>
+  <main class="home-main">
+    <section class="home-hero border-b border-slate-200 bg-slate-100 text-slate-800">
+      <div class="home-hero__layout mx-auto grid max-w-7xl gap-10 px-5 py-14 sm:px-8 sm:py-20 lg:grid-cols-[1fr_0.9fr] lg:items-center">
+        <div class="home-hero__copy">
           <p class="text-sm font-semibold uppercase tracking-[0.16em] text-blue-800">ARGIA · Bizkaia · Desde 2001</p>
           <h1 class="mt-5 max-w-2xl text-4xl font-bold leading-tight tracking-tight text-slate-950 sm:text-5xl lg:text-6xl">
             Instalaciones eléctricas y mantenimiento profesional
@@ -38,10 +39,10 @@
             Soluciones de baja tensión para empresas, comunidades y hogares. Incorporamos herramientas de seguimiento conectado para apoyar el mantenimiento de las instalaciones.
           </p>
           <div class="mt-8 flex flex-wrap gap-3">
-            <a href="instalacion-conectada.html" class="rounded-md bg-blue-900 px-5 py-3 font-semibold text-white transition hover:bg-blue-800">
+            <a href="instalacion-conectada.html" class="home-hero__primary-link rounded-md bg-blue-900 px-5 py-3 font-semibold text-white transition hover:bg-blue-800">
               Consultar instalación piloto
             </a>
-            <a href="#servicios" class="rounded-md border border-slate-400 px-5 py-3 font-semibold text-slate-800 transition hover:border-blue-800 hover:text-blue-900">
+            <a href="#servicios" class="home-hero__secondary-link rounded-md border border-slate-400 px-5 py-3 font-semibold text-slate-800 transition hover:border-blue-800 hover:text-blue-900">
               Servicios
             </a>
           </div>
@@ -50,7 +51,7 @@
           </p>
         </div>
 
-        <div class="border border-slate-300 bg-white p-5 shadow-sm sm:p-7">
+        <div class="pilot-card border border-slate-300 bg-white p-5 shadow-sm sm:p-7">
           <div class="flex items-start justify-between gap-4 border-b border-slate-200 pb-4">
             <div>
               <p class="text-xs font-semibold uppercase tracking-[0.15em] text-blue-800">Instalación piloto</p>
@@ -87,7 +88,7 @@
       </div>
     </section>
 
-    <section id="quienes-somos" class="border-b border-slate-200 bg-white">
+    <section id="quienes-somos" class="home-about border-b border-slate-200 bg-white">
       <div class="mx-auto grid max-w-7xl gap-8 px-5 py-14 sm:px-8 sm:py-16 lg:grid-cols-[1.2fr_0.8fr] lg:items-center">
         <div>
           <p class="text-sm font-bold uppercase tracking-[0.16em] text-blue-800">ARGIA · Bizkaia</p>
@@ -97,11 +98,11 @@
           </p>
         </div>
         <div class="grid grid-cols-2 gap-4">
-          <div class="border-l-2 border-blue-900 bg-slate-50 p-5">
+          <div class="home-about__stat border-l-2 border-blue-900 bg-slate-50 p-5">
             <p class="text-3xl font-bold text-slate-950">18</p>
             <p class="mt-1 text-sm text-slate-600">personas en el equipo</p>
           </div>
-          <div class="border-l-2 border-blue-900 bg-slate-50 p-5">
+          <div class="home-about__stat border-l-2 border-blue-900 bg-slate-50 p-5">
             <p class="text-3xl font-bold text-slate-950">12</p>
             <p class="mt-1 text-sm text-slate-600">técnicos electricistas</p>
           </div>
@@ -109,7 +110,7 @@
       </div>
     </section>
 
-    <section id="servicios" class="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-20">
+    <section id="servicios" class="home-services mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-20">
       <div class="max-w-2xl">
         <p class="text-sm font-bold uppercase tracking-[0.16em] text-blue-800">Qué hacemos · Nuestros servicios</p>
         <h2 class="mt-3 text-3xl font-bold tracking-tight text-slate-900 sm:text-4xl">Soluciones eléctricas para empresas, comunidades y hogares</h2>
@@ -139,7 +140,7 @@
       </div>
     </section>
 
-    <section class="border-y border-slate-200 bg-white">
+    <section class="home-connected border-y border-slate-200 bg-white">
       <div class="mx-auto grid max-w-7xl gap-10 px-5 py-16 sm:px-8 lg:grid-cols-[0.8fr_1.2fr] lg:py-20">
         <div>
           <p class="text-sm font-bold uppercase tracking-[0.16em] text-blue-800">Nuevo servicio · Monitorización</p>
@@ -153,17 +154,17 @@
           </a>
         </div>
         <div class="grid gap-4 sm:grid-cols-3">
-          <div class="border border-slate-200 bg-slate-50 p-5">
+          <div class="home-connected__metric border border-slate-200 bg-slate-50 p-5">
             <p class="text-sm font-medium text-slate-500">Mediciones</p>
             <p class="mt-2 font-semibold text-slate-900">Tensión, corriente y potencia</p>
             <p class="mt-2 text-sm text-slate-600">Datos para conocer el comportamiento eléctrico.</p>
           </div>
-          <div class="border border-slate-200 bg-slate-50 p-5">
+          <div class="home-connected__metric border border-slate-200 bg-slate-50 p-5">
             <p class="text-sm font-medium text-slate-500">Seguimiento</p>
             <p class="mt-2 font-semibold text-slate-900">Temperatura de bornes</p>
             <p class="mt-2 text-sm text-slate-600">Una señal útil para programar revisiones.</p>
           </div>
-          <div class="border border-slate-200 bg-slate-50 p-5">
+          <div class="home-connected__metric border border-slate-200 bg-slate-50 p-5">
             <p class="text-sm font-medium text-slate-500">Información</p>
             <p class="mt-2 font-semibold text-slate-900">Lecturas cada 15 minutos</p>
             <p class="mt-2 text-sm text-slate-600">Registros del cuadro general y del subcuadro de frío.</p>
@@ -172,7 +173,7 @@
       </div>
     </section>
 
-    <section id="clientes" class="mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-20">
+    <section id="clientes" class="home-clients mx-auto max-w-7xl px-5 py-16 sm:px-8 lg:py-20">
       <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
         <div>
           <p class="text-sm font-bold uppercase tracking-[0.16em] text-blue-800">Experiencia en distintos sectores</p>
@@ -187,7 +188,7 @@
     </section>
   </main>
 
-  <footer class="bg-slate-950 px-5 py-7 text-center text-sm text-slate-400">
+  <footer class="site-footer bg-slate-950 px-5 py-7 text-center text-sm text-slate-400">
     <p class="font-semibold text-white">ARGIA Instalaciones Eléctricas S.L.</p>
     <p class="mt-1">Empresa ficticia con fines educativos · Bizkaia</p>
   </footer>
